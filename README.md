@@ -36,14 +36,6 @@
 
 ## <p align="center">💬 A little more about me</p>
 
-<p align="center">
-🛠️ Mechatronic Engineer <br>
-🥋 I practice MMA and enjoy testing my limits <br>
-🧩 Ambidextrous and passionate about mental challenges <br>
-🎧 Always listening to Music<br>
-♟️ Chess player in my free time <br>
-</p>
-
 ---
 
 <!--Tools-->
@@ -128,11 +120,6 @@
 <img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
 </a>
 
-<!-- Figma descripton link -->
-<a href="https://help.figma.com/hc/en-us/articles/14563969806359-What-is-Figma">
-<!--  Figma img -->
-<img align="left" alt="Figma" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"   />
-</a>
 
 </p>
 
@@ -141,15 +128,6 @@
 <p align="center">
 
 ---
-
-<!--Best Repositories-->
-
-
-<!-- ## <p align="center">📦 My Best Repositories</p>
-<p align="center">
-  <a href="https://github.com/BruceStar314/portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BruceStar314&repo=portfolio&theme=tokyonight" />
-  </a>
     <a href="https://github.com/BruceStar314/Community-Self-Defense">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=BruceStar314&repo=Communituy-Self-Defnese&theme=tokyonight" />
   </a>
