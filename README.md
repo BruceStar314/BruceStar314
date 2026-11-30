@@ -1,1 +1,120 @@
+<p align="center">
+  <br/><br/>
+  <img height="170" src="https://streak-stats.demolab.com?user=BruceStar314&theme=midnight-purple&hide_border=true" width="400px"/>
+</p>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BruceStar314&theme=high-contrast&hide_border=true&area=true" />
+<br clear="both" />
+
+---
+
+<h2 align="center"> 🛡️ IT & Cybersecurity Stack </h2>
+<br/>
+
+<h4 align="center">Operating Systems · Scripting · Infrastructure & Cloud</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=kali" width="40" height="40" alt="Kali Linux" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=debian" width="40" height="40" alt="Debian" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=arch" width="40" height="40" alt="Arch Linux" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=redhat" width="40" height="40" alt="Red Hat" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=windows" width="40" height="40" alt="Windows" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=bash" width="40" height="40" alt="Bash" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=powershell" width="40" height="40" alt="PowerShell" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=kubernetes" width="40" height="40" alt="Kubernetes" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=ansible" width="40" height="40" alt="Ansible" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=terraform" width="40" height="40" alt="Terraform" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Azure" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=cloudflare" width="40" height="40" alt="Cloudflare" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<h4 align="center">Security Tools & Training</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="36" height="36" alt="Wireshark" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="36" height="36" alt="Burp Suite" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="36" height="36" alt="Metasploit" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/owasp/000000/white" width="36" height="36" alt="OWASP" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/splunk/000000/white" width="36" height="36" alt="Splunk" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="36" height="36" alt="Hack The Box" />
+    </td>
+    <td align="center" width="96">
+        <img src="https://cdn.simpleicons.org/tryhackme/212C42/white" width="36" height="36" alt="TryHackMe" />
+    </td>
+  </tr>
+</table>
+
+<br/>
