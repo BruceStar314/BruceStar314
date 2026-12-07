@@ -1,6 +1,5 @@
 <p align="center">
   <br/>
-  <img src="https://count.getloli.com/@BruceStar314?name=BruceStar314&theme=moebooru&padding=5&offset=0&align=center&scale=1&pixelated=1&darkmode=0" width="400px" />
   <img src=".github/assets/stats.svg" width="400px" />
   <img height="170" src="https://streak-stats.demolab.com?user=BruceStar314&theme=midnight-purple&hide_border=true" width="400px" />
   <img width="400px" src=".github/assets/metrics-stats.svg" />
