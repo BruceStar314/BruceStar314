@@ -60,10 +60,11 @@
     </td>
     <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
-    </td>
+<td align="center" width="96">
+  <a href="https://en.wikipedia.org/wiki/GitHub" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
+  </a>
+</td>
   </tr>
 
   <tr>
