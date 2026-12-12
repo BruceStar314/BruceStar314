@@ -58,32 +58,32 @@
 
   <tr>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Bash_(Unix_shell)" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=bash" width="40" height="40" alt="Bash" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/PowerShell" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=powershell" width="40" height="40" alt="PowerShell" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Python_(programming_language)" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/MySQL" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Git" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
         </a>
 <td align="center" width="96">
