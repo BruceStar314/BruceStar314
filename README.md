@@ -20,37 +20,37 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Linux" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Kali_Linux" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=kali" width="40" height="40" alt="Kali Linux" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Ubuntu" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Debian" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=debian" width="40" height="40" alt="Debian" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Arch_Linux" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=arch" width="40" height="40" alt="Arch Linux" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=redhat" width="40" height="40" alt="Red Hat" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Microsoft_Windows" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=windows" width="40" height="40" alt="Windows" />
         </a>
     </td>
