@@ -95,37 +95,37 @@
 
   <tr>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Docker_(software)" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Kubernetes" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=kubernetes" width="40" height="40" alt="Kubernetes" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Ansible_(software)" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=ansible" width="40" height="40" alt="Ansible" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Terraform_(software)" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=terraform" width="40" height="40" alt="Terraform" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Amazon_Web_Services" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Azure_DevOps_Server" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Azure" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Cloudflare" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=cloudflare" width="40" height="40" alt="Cloudflare" />
         </a>
     </td>
