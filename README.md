@@ -20,46 +20,72 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=kali" width="40" height="40" alt="Kali Linux" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=debian" width="40" height="40" alt="Debian" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=arch" width="40" height="40" alt="Arch Linux" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=redhat" width="40" height="40" alt="Red Hat" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=windows" width="40" height="40" alt="Windows" />
+        </a>
     </td>
   </tr>
 
   <tr>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=bash" width="40" height="40" alt="Bash" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=powershell" width="40" height="40" alt="PowerShell" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
+        </a>
 <td align="center" width="96">
   <a href="https://en.wikipedia.org/wiki/GitHub" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
@@ -69,25 +95,39 @@
 
   <tr>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=kubernetes" width="40" height="40" alt="Kubernetes" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=ansible" width="40" height="40" alt="Ansible" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=terraform" width="40" height="40" alt="Terraform" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Azure" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=cloudflare" width="40" height="40" alt="Cloudflare" />
+        </a>
     </td>
   </tr>
 </table>
@@ -99,25 +139,39 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="36" height="36" alt="Wireshark" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="36" height="36" alt="Burp Suite" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="36" height="36" alt="Metasploit" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/owasp/000000/white" width="36" height="36" alt="OWASP" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/splunk/000000/white" width="36" height="36" alt="Splunk" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="36" height="36" alt="Hack The Box" />
+        </a>
     </td>
     <td align="center" width="96">
+        <a href="" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/tryhackme/212C42/white" width="36" height="36" alt="TryHackMe" />
+        </a>
     </td>
   </tr>
 </table>
