@@ -7,9 +7,6 @@
   <img width="400px" src=".github/assets/metrics-activity.svg" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BruceStar314&theme=high-contrast&hide_border=true&area=true" />
-<br clear="both" />
-
 ---
 
 <h2 align="center"> 🛡️ IT & Cybersecurity Stack </h2>
