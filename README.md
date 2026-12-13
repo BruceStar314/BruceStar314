@@ -139,37 +139,37 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Wireshark" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="36" height="36" alt="Wireshark" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Burp_Suite" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="36" height="36" alt="Burp Suite" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Metasploit" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="36" height="36" alt="Metasploit" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/OWASP" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/owasp/000000/white" width="36" height="36" alt="OWASP" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://en.wikipedia.org/wiki/Splunk" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/splunk/000000/white" width="36" height="36" alt="Splunk" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.hackthebox.com/about-us" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="36" height="36" alt="Hack The Box" />
         </a>
     </td>
     <td align="center" width="96">
-        <a href="" target="_blank" rel="noopener noreferrer">
+        <a href="https://de.wikipedia.org/wiki/TryHackMe" target="_blank" rel="noopener noreferrer">
         <img src="https://cdn.simpleicons.org/tryhackme/212C42/white" width="36" height="36" alt="TryHackMe" />
         </a>
     </td>
