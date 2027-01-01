@@ -123,8 +123,8 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="441.0533869115959" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="441.0533869115959" y="0" width="18.94661308840413" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="446.30497925311204" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="446.30497925311204" y="0" width="13.695020746887966" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -136,7 +136,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>95.88%</div>
+                                <div>97.02%</div>
                             </small>
                         </div>
                     </section>
@@ -149,7 +149,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>4.12%</div>
+                                <div>2.98%</div>
                             </small>
                         </div>
                     </section>
